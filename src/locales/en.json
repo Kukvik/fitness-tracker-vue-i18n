@@ -1,0 +1,55 @@
+{
+  "app": {
+    "title": "Fitness Tracker",
+    "description": "Track your workouts and progress"
+  },
+  "workouts": {
+    "title": "My Workouts",
+    "addNew": "Add New Workout",
+    "empty": "No workouts yet. Add your first one!",
+    "type": "Type",
+    "duration": "Duration",
+    "calories": "Calories",
+    "date": "Date",
+    "actions": "Actions"
+  },
+  "workoutTypes": {
+    "cardio": "Cardio",
+    "strength": "Strength Training",
+    "yoga": "Yoga",
+    "hiit": "HIIT",
+    "other": "Other"
+  },
+  "form": {
+    "title": "Add Workout",
+    "editTitle": "Edit Workout",
+    "type": "Workout Type",
+    "duration": "Duration (minutes)",
+    "calories": "Calories burned",
+    "date": "Date",
+    "notes": "Notes",
+    "save": "Save",
+    "update": "Update",
+    "cancel": "Cancel"
+  },
+  "stats": {
+    "title": "Statistics",
+    "totalWorkouts": "Total Workouts",
+    "totalDuration": "Total Duration",
+    "totalCalories": "Total Calories",
+    "avgDuration": "Avg. Duration",
+    "avgCalories": "Avg. Calories"
+  },
+  "buttons": {
+    "add": "Add",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "added": "Workout added successfully!",
+    "updated": "Workout updated successfully!",
+    "deleted": "Workout deleted successfully!"
+  }
+}
